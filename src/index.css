@@ -9,3 +9,18 @@ body {
   align-items: center;
   justify-content: center;
 }
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+h1 {
+  text-align: center;
+}
+img {
+  width: 150px;
+  height: 150px;
+  align-self: center;
+}
